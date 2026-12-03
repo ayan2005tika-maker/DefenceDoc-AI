@@ -1,0 +1,9 @@
+Acronym,Input Context,Expected Meaning,Predicted Meaning,Correct,Improved Prediction,Improved Correct
+QR,Defence procurement requires QR approval,Qualitative Requirements,Qualitative Requirements,True,Qualitative Requirements,True
+QR,The camera scans a QR code,Quick Response,Qualitative Requirements,False,Quick Response,True
+AoN,The proposal received AoN,Acceptance of Necessity,Acceptance of Necessity,True,Acceptance of Necessity,True
+GSQR,The army prepared GSQR,General Staff Qualitative Requirements,General Staff Qualitative Requirements,True,General Staff Qualitative Requirements,True
+ToT,The company received ToT,Transfer of Technology,Transfer of Technology,True,Transfer of Technology,True
+IDDM,The project follows IDDM policy,"Indigenously Designed, Developed and Manufactured","Indigenously Designed, Developed and Manufactured",True,"Indigenously Designed, Developed and Manufactured",True
+RFI,The department issued an RFI,Request for Information,Request for Information,True,Request for Information,True
+L1,The L1 bidder was selected,Lowest Financial Bidder,Lowest Financial Bidder,True,Lowest Financial Bidder,True
